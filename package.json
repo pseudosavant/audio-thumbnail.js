@@ -1,0 +1,44 @@
+{
+  "name": "audio-thumbnail.js",
+  "version": "1.0.0",
+  "description": "Generate album art URLs for audio files in the browser (ESM only)",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./src/audio-thumbnail.js",
+      "types": "./src/audio-thumbnail.d.ts",
+      "default": "./src/audio-thumbnail.js"
+    }
+  },
+  "types": "./src/audio-thumbnail.d.ts",
+  "files": [
+    "src/audio-thumbnail.js",
+    "src/audio-thumbnail.d.ts",
+    "src/extract/mp3.js",
+    "src/extract/m4a.js",
+    "src/extract/mka.js",
+    "src/extract/mkv.js",
+    "src/internal/fetch-bytes.js",
+    "src/internal/sidecar.js",
+    "src/internal/transcode.js",
+    "src/internal/util.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pseudosavant/audio-thumbnail.js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pseudosavant/audio-thumbnail.js/issues"
+  },
+  "homepage": "https://github.com/pseudosavant/audio-thumbnail.js#readme",
+  "keywords": [
+    "audio",
+    "album-art",
+    "thumbnail",
+    "browser",
+    "objecturl",
+    "datauri",
+    "esm"
+  ]
+}
