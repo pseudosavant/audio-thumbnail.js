@@ -1,4 +1,4 @@
-// audio-thumbnail.js v1.0.0
+// audio-thumbnail.js v1.0.1
 // Browser-only, ESM-only
 
 import { getCachedSidecarVerdict, makeSidecarCandidateGroups, validateSidecarURL } from './internal/sidecar.js';
